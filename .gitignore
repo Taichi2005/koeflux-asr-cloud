@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.cache/
+output_transcripts/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.srt
+*.onnx
+*.safetensors
+*.bin
+*.log
+.ipynb_checkpoints/
